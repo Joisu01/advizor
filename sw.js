@@ -3,7 +3,7 @@
  * een cache met het versienummer in de naam. Verstuurt niets en leest niets van je gegevens: die staan in IndexedDB en
  * blijven buiten deze worker. Verzoeken naar andere sites (de optionele koppelingen) gaan ongewijzigd door. */
 'use strict';
-var VERSION = '2.15.0-4ccdc337cc';
+var VERSION = '2.16.0-f943ade9bb';
 var CACHE = 'etf-portefeuille-' + VERSION;
 var FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-192.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 

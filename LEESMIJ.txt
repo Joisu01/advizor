@@ -1,4 +1,4 @@
-Mijn ETF-portefeuille v2.15.0 — PWA-versie (app voor gsm en computer)
+Mijn ETF-portefeuille v2.16.0 — PWA-versie (app voor gsm en computer)
 
 Deze map bevat GEEN persoonlijke gegevens. Zet ze op een https-adres (bv. GitHub Pages, Netlify of Cloudflare Pages)
 of start ze lokaal (python3 -m http.server 8080 in deze map, dan http://localhost:8080). Open het adres en kies "Installeren".
